@@ -1,4 +1,4 @@
-{% set version = "9.3.1" %}
+{% set version = "9.9.3" %}
 
 package:
   name: gradle
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/gradle/gradle/archive/v{{ version }}.tar.gz
-  sha256: 50459cce74c28f86dfe4dc99c444812689bea40202984760230348e389533a27
+  sha256: 548806e7269666a6c337d3901a57380b90572f60ca99888894ec0409c3b12b90
 
 build:
   number: 0
@@ -14,16 +14,16 @@ build:
 
 requirements:
   host:
-    # https://github.com/gradle/gradle/blob/v9.3.1/settings.gradle.kts#L343
+    # Gradle 9.9.x builds with JDK 17
     - openjdk >=17,<18
   run:
     - __unix  # [unix]
     - __win  # [win]
-    - openjdk >=17,<26
+    - openjdk >=17,<28
 
 test:
   requires:
-    - openjdk >=17,<26
+    - openjdk >=17,<28
   commands:
     - gradle -v
     # gradle doesn't show patch version if it's 0
