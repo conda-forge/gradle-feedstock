@@ -1,4 +1,4 @@
-{% set version = "9.9.3" %}
+{% set version = "9.10.0-M2" %}
 
 package:
   name: gradle
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/gradle/gradle/archive/v{{ version }}.tar.gz
-  sha256: 548806e7269666a6c337d3901a57380b90572f60ca99888894ec0409c3b12b90
+  sha256: 7b2e8178db413856a37fbf68831fbba163e995431a03b4bdd8f98c5e761b3f64
 
 build:
   number: 0
